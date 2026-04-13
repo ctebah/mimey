@@ -2,10 +2,28 @@
   "name": "ctebah/mimey",
   "description": "PHP package for converting file extensions to MIME types and vice versa.",
   "license": "MIT",
+  "homepage": "https://github.com/ctebah/mimey",
+  "keywords": [
+    "mime",
+    "mime-type",
+    "file-extension",
+    "apache",
+    "mime.types"
+  ],
+  "support": {
+    "issues": "https://github.com/ctebah/mimey/issues",
+    "source": "https://github.com/ctebah/mimey"
+  },
   "authors": [
     {
       "name": "Ralph Khattar",
-      "email": "ralph.khattar@gmail.com"
+      "email": "ralph.khattar@gmail.com",
+      "role": "Author"
+    },
+    {
+      "name": "ctebah",
+      "homepage": "https://github.com/ctebah",
+      "role": "Maintainer"
     }
   ],
   "require": {

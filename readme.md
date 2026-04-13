@@ -1,14 +1,13 @@
-Mimey
-=====
+# ctebah/mimey (Mimey)
 
-PHP package for converting file extensions to MIME types and vice versa.
+PHP library for converting file extensions to MIME types and vice versa. Installable as **`ctebah/mimey`** on [Packagist](https://packagist.org/packages/ctebah/mimey).
 
-[![Build Status](https://travis-ci.org/ralouphie/mimey.svg?branch=master)](https://travis-ci.org/ralouphie/mimey)
-[![Coverage Status](https://coveralls.io/repos/ralouphie/mimey/badge.svg?branch=master&service=github)](https://coveralls.io/github/ralouphie/mimey?branch=master)
-[![Code Climate](https://codeclimate.com/github/ralouphie/mimey/badges/gpa.svg)](https://codeclimate.com/github/ralouphie/mimey)
-[![Latest Stable Version](https://img.shields.io/packagist/v/ralouphie/mimey.svg)](https://packagist.org/packages/ralouphie/mimey)
-[![Downloads per Month](https://img.shields.io/packagist/dm/ralouphie/mimey.svg)](https://packagist.org/packages/ralouphie/mimey)
-[![License](https://img.shields.io/packagist/l/ralouphie/mimey.svg)](https://packagist.org/packages/ralouphie/mimey)
+**Repository:** [github.com/ctebah/mimey](https://github.com/ctebah/mimey) — public; clone `https://github.com/ctebah/mimey.git` or `git@github.com:ctebah/mimey.git` (matches `origin`).
+
+[![Latest Stable Version](https://img.shields.io/packagist/v/ctebah/mimey.svg)](https://packagist.org/packages/ctebah/mimey)
+[![License](https://img.shields.io/packagist/l/ctebah/mimey.svg)](https://packagist.org/packages/ctebah/mimey)
+
+This package is a maintained fork of **[`ralouphie/mimey`](https://packagist.org/packages/ralouphie/mimey)** (same MIT license and original copyright; see [`license`](license)). Upstream mapping logic and API are preserved; the **`ctebah/mimey`** package exists so dependents (for example **UFW**) can require it from Packagist without a custom Composer `repositories` entry.
 
 This package uses [httpd][]'s [mime.types][] to generate a mapping of file extension to MIME type and the other way around.
 
@@ -17,6 +16,14 @@ which is then wrapped by helper class `\Mimey\MimeTypes`.
 
 [httpd]: https://httpd.apache.org/docs/current/programs/httpd.html
 [mime.types]: https://svn.apache.org/repos/asf/httpd/httpd/trunk/docs/conf/mime.types
+
+## Install
+
+Requires PHP **>= 5.4** (see `composer.json`).
+
+```bash
+composer require ctebah/mimey
+```
 
 ## Usage
 
@@ -95,12 +102,4 @@ The file can then be loaded to avoid overhead of repeated `$builder->add(...)` c
 // Load the conversions from a cached file.
 $builder = \Mimey\MimeMappingBuilder::load($cache_file_path);
 $mimes = new \Mimey\MimeTypes($builder->getMapping());
-```
-
-## Install
-
-Compatible with PHP >= 5.4.
-
-```
-composer require ralouphie/mimey
 ```
